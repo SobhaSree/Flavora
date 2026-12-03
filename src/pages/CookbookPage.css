@@ -1,0 +1,168 @@
+.cookbook-page {
+  padding-block: clamp(2rem, 4.5vw, 3.75rem) var(--space-16);
+  display: grid;
+  gap: var(--space-8);
+}
+
+.cookbook-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-6);
+}
+
+.cookbook-header__title {
+  font-size: var(--text-4xl);
+  color: var(--color-forest);
+  margin-block: var(--space-2);
+}
+
+.cookbook-stats {
+  padding: var(--space-4) var(--space-6);
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  background-color: var(--color-surface);
+}
+
+.cookbook-stats:hover {
+  transform: none;
+}
+
+.cookbook-stats__num {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  color: var(--color-forest);
+  line-height: 1.1;
+}
+
+.cookbook-stats__label {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-ink-muted);
+}
+
+.cookbook-stats__divider {
+  width: 1px;
+  height: 36px;
+  background-color: var(--color-border);
+}
+
+.cookbook-collections {
+  padding: var(--space-5);
+  display: grid;
+  gap: var(--space-3);
+  background-color: var(--color-surface);
+}
+
+.cookbook-collections:hover {
+  transform: none;
+}
+
+.cookbook-collections__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.cookbook-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.collection-tab-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.collection-delete-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-cream);
+  color: var(--color-ink-muted);
+  display: grid;
+  place-items: center;
+  transition: all var(--transition-fast);
+}
+
+.collection-delete-btn:hover {
+  border-color: var(--color-error);
+  color: var(--color-error);
+  background-color: var(--color-terracotta-50);
+}
+
+.cookbook-new-form {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  max-width: 360px;
+}
+
+.cookbook-error {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-error);
+}
+
+.cookbook-card-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.cookbook-card-collections {
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  background-color: var(--color-cream-alt);
+  border: 1px solid var(--color-border);
+  display: grid;
+  gap: 0.45rem;
+}
+
+.cookbook-card-collections__label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-ink-muted);
+}
+
+.cookbook-card-collections__pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.mini-col-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.22rem;
+  padding: 0.28rem 0.65rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-surface);
+  color: var(--color-ink-secondary);
+  font-size: 0.72rem;
+  font-weight: 600;
+  transition: all var(--transition-fast);
+}
+
+.mini-col-btn:hover {
+  border-color: var(--color-forest);
+}
+
+.mini-col-btn--active {
+  background-color: var(--color-forest);
+  border-color: var(--color-forest);
+  color: var(--color-cream);
+}
